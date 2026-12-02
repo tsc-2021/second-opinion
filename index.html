@@ -510,3 +510,489 @@
       vertical-align: top;
       text-align: left;
     }
+
+    .company-table th {
+      width: 120px;
+      color: #e4ede8;
+      font-weight: 700;
+    }
+
+    .company-table td {
+      color: #b5c3bd;
+    }
+
+    .copyright {
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding-top: 18px;
+      font-size: 12.5px;
+      color: #97a8a0;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .grid-3,
+      .grid-2,
+      .steps,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .menu-toggle {
+        display: inline-block;
+      }
+
+      nav {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: #fff;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 18px 20px;
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow);
+      }
+
+      nav.open {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-sub">合同会社TSC</span>
+        <span class="brand-name">不動産リースバック セカンドオピニオン</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く">☰</button>
+
+      <nav id="mainNav">
+        <a href="#worries">よくある迷い</a>
+        <a href="#points">整理する論点</a>
+        <a href="#strength">士業連携の強み</a>
+        <a href="#flow">相談の流れ</a>
+        <a href="#faq">よくある質問</a>
+        <a href="#company">会社概要</a>
+        <a href="#contact" class="btn btn-primary">相談・整理を依頼する</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">他社提案の比較・論点整理｜無理な営業なし</span>
+          <h1>他社のリースバック提案、<br />その条件で本当に納得できますか？</h1>
+          <p class="hero-lead">
+            買取価格や毎月の家賃だけでなく、買い戻し条件、契約更新・解約の仕組み、
+            税金・共有・借地・相続などの周辺論点まで。不動産実務と士業連携の視点から、
+            ご自身の状況に合った判断材料を整理するセカンドオピニオンです。
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">他社提案について相談する</a>
+            <a href="#points" class="btn btn-outline">確認すべき論点を見る</a>
+          </div>
+          <p class="hero-note">
+            ※提案書・査定書がまだ手元にない段階や、話だけ整理したい段階でもご相談いただけます。
+          </p>
+        </div>
+
+        <aside class="hero-card">
+          <h2>こんな「モヤモヤ」はありませんか？</h2>
+          <ul class="check-list">
+            <li>提示された買取価格が妥当なのか判断できない</li>
+            <li>毎月の家賃が長く続いたときの負担感が読めない</li>
+            <li>買い戻しの条件や期限、将来の住み続け方が不安</li>
+            <li>家族・親族の同意や、共有・借地・相続が絡んでいる</li>
+            <li>別の売却・活用手段と比べたうえで決めたい</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Worries -->
+    <section id="worries">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">WHY SECOND OPINION</div>
+          <h2 class="section-title">リースバックは「目先の金額」だけで決めると<br />後からズレが起きやすい仕組みです</h2>
+          <p class="section-desc">
+            不動産リースバックは、売却して資金を得ながら賃貸として住み続けられる一方、
+            短期的な条件だけでなく中長期の暮らし方や権利・税務の影響もあわせて考える必要があります。
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <span class="card-num">POINT 01</span>
+            <h3>買取額と家賃のバランス</h3>
+            <p>
+              一時的にまとまった資金が得られても、家賃設定や将来の改定・更新の条件によっては、
+              トータルの収支や生活設計に影響が出ることがあります。
+            </p>
+          </div>
+
+          <div class="card">
+            <span class="card-num">POINT 02</span>
+            <h3>契約条件と将来リスク</h3>
+            <p>
+              「将来買い戻せるか」の条件や期間、契約形態、万が一の転居・退去時の扱いなど、
+              契約書や提案書の細部まで確認しておくべき論点があります。
+            </p>
+          </div>
+
+          <div class="card">
+            <span class="card-num">POINT 03</span>
+            <h3>家族・相続・権利関係の絡み</h3>
+            <p>
+              共有名義、借地・底地、空き家、親の介護や相続などが関わる場合、
+              不動産の査定だけでは見えてこない手続きや選択肢が存在します。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Points -->
+    <section id="points" class="alt-bg">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">WHAT WE ORGANIZE</div>
+          <h2 class="section-title">セカンドオピニオンで整理する3つの視点</h2>
+          <p class="section-desc">
+            他社提案を一方的に否定するのではなく、「良い点・確認すべき点・他の選択肢」を
+            客観的に整理し、ご自身やご家族が納得して決断するための土台をつくります。
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <h3>1. 条件・資金面の整理</h3>
+            <p>
+              提示された買取条件・家賃水準・諸費用・想定される税務上の論点などを整理し、
+              手残りや今後の支払いイメージを落ち着いて確認します。
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>2. 権利・契約面の論点抽出</h3>
+            <p>
+              買い戻し条件、契約期間、名義・共有・借地・抵当権や登記まわりの論点など、
+              見落としやすい確認事項を棚卸しします。
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>3. 代替案との比較検討</h3>
+            <p>
+              リースバックを進める・条件を詰め直すだけでなく、通常の売却、住み替え、
+              家族間での対応や士業相談など、別の選択肢も含めて整理します。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Strength -->
+    <section id="strength">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">OUR STRENGTH</div>
+          <h2 class="section-title">士業連携と「複雑案件」の実務知見が<br />判断の精度を高めます</h2>
+          <p class="section-desc">
+            合同会社TSCでは、税理士・弁護士・司法書士・土地家屋調査士などの士業と連携し、
+            共有・借地・空き家・相続など、一般的な不動産取引では整理しきれない案件にも向き合ってきました。
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>不動産実務と専門士業の役割分担</h3>
+            <p>
+              身近に相談できる士業がいなくても、まずは不動産実務の観点から論点を整理し、
+              税務・法務・登記・測量など専門判断が必要な領域は連携士業と確認・接続できる体制を整えています。
+              ※法的判断や個別税務申告・代理は各士業の専門領域となります。
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>「売る・契約する」を急がない中立スタンス</h3>
+            <p>
+              セカンドオピニオンの目的は、納得感のない契約や焦った決断を防ぐことです。
+              他社提案を進めるという結論も含め、ご自身の状況に合う選択を一緒に整理します。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flow -->
+    <section id="flow" class="alt-bg">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">CONSULTATION FLOW</div>
+          <h2 class="section-title">ご相談の流れ</h2>
+          <p class="section-desc">
+            現在の状況やお手元にある資料に合わせて、無理のないステップで論点を整理します。
+          </p>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step-label">STEP 01</div>
+            <h3>お問い合わせ</h3>
+            <p>フォームより状況や気になる点をお知らせください。資料が揃っていなくても構いません。</p>
+          </div>
+
+          <div class="step">
+            <div class="step-label">STEP 02</div>
+            <h3>状況・提案の確認</h3>
+            <p>他社から受けた提案内容やご希望、ご家族・権利関係などの前提条件を伺います。</p>
+          </div>
+
+          <div class="step">
+            <div class="step-label">STEP 03</div>
+            <h3>論点・選択肢の整理</h3>
+            <p>確認すべきポイントや代替案を整理し、必要に応じて連携士業の視点も踏まえてお伝えします。</p>
+          </div>
+
+          <div class="step">
+            <div class="step-label">STEP 04</div>
+            <h3>ご自身の判断</h3>
+            <p>整理した材料をもとに、他社との交渉・見直しや別手段の検討など次の一歩をお決めいただけます。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">FAQ</div>
+          <h2 class="section-title">よくあるご質問</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>他社の提案書や査定書がまだ手元にない場合でも相談できますか？</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              はい、ご相談いただけます。口頭で伺った条件や「検討を始めようとしている段階の不安」をもとに、
+              今後確認すべきポイントや比較の視点を整理することができます。
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>相談したら、リースバックや不動産売却を無理に勧められませんか？</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              無理な営業や契約の押し付けは行いません。セカンドオピニオンは「今の提案や選択肢を客観的に整理すること」が目的ですので、
+              他社提案を進める判断や、一旦見送る判断も含めて尊重します。
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>身近に税理士や弁護士・司法書士がいませんが大丈夫ですか？</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              大丈夫です。まずは不動産実務の観点から論点を整理し、税金・法律・登記・測量などの専門論点が出てきた場合には、
+              提携する士業と連携しながら確認・案内できる体制を整えています。
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>他社の査定額より高く売れることを保証してくれるサービスですか？</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-a">
+              特定の価格や取引成果を保証するサービスではありません。物件の状態や市場環境、契約条件、周辺事情を踏まえ、
+              実務上で確認すべき論点や代替案を整理して判断材料をお渡しするものです。
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="alt-bg">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">CONTACT</div>
+          <h2 class="section-title">セカンドオピニオンのご相談・お問い合わせ</h2>
+          <p class="section-desc">
+            他社の提案書・査定書に関する迷いや、今後の進め方についてお気軽にご相談ください。
+          </p>
+        </div>
+
+        <div class="form-wrap">
+          <form id="consultForm">
+            <div class="form-group">
+              <label for="name">お名前<span class="req">必須</span></label>
+              <input id="name" name="name" type="text" required placeholder="例：山田 太郎" />
+            </div>
+
+            <div class="form-group">
+              <label for="email">メールアドレス<span class="req">必須</span></label>
+              <input id="email" name="email" type="email" required placeholder="example@domain.jp" />
+            </div>
+
+            <div class="form-group">
+              <label for="tel">電話番号（任意）</label>
+              <input id="tel" name="tel" type="tel" placeholder="03-4500-2490" />
+            </div>
+
+            <div class="form-group">
+              <label for="status">現在の状況<span class="req">必須</span></label>
+              <select id="status" name="status" required>
+                <option value="">選択してください</option>
+                <option value="has-proposal">他社からリースバックの提案書・査定書を受け取っている</option>
+                <option value="considering">リースバックを検討中だが、他社提案はまだない</option>
+                <option value="inheritance-shared">相続・共有・借地・空き家などが絡んでいる</option>
+                <option value="other">その他の不動産・契約条件について整理したい</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">ご相談内容・気になっている点<span class="req">必須</span></label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+                placeholder="例：買取価格や家賃設定の妥当性を確認したい、買い戻し条件や家族への説明で迷っている、など"
+              ></textarea>
+            </div>
+
+            <div class="checkbox-row">
+              <input id="agree" name="agree" type="checkbox" required />
+              <label for="agree" style="font-weight: 400; margin: 0;">
+                特定の価格や成果を保証するものではなく、実務上の論点整理・選択肢比較を目的とした相談であること、
+                および入力内容の取り扱いに同意します。
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary">相談内容を送信する</button>
+
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="company">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>会社概要</h3>
+          <table class="company-table">
+            <tbody>
+              <tr>
+                <th>会社名</th>
+                <td>合同会社TSC</td>
+              </tr>
+              <tr>
+                <th>代表取締役</th>
+                <td>鍋島重茂</td>
+              </tr>
+              <tr>
+                <th>免許証番号</th>
+                <td>宅地建物取引業者 東京(2)第106414号</td>
+              </tr>
+              <tr>
+                <th>所在地</th>
+                <td>〒103-0024<br />東京都中央区日本橋小舟町8-13-203号室天翔日本橋ビル</td>
+              </tr>
+              <tr>
+                <th>電話&amp;FAX</th>
+                <td><a href="tel:03-4500-2490" style="text-decoration: underline;">03-4500-2490</a></td>
+              </tr>
+              <tr>
+                <th>関連リンク</th>
+                <td>
+                  <a href="https://x.gd/KybF3" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">https://x.gd/KybF3</a>
+                  ／
+                  <a href="https://www.tsc-p.com/" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">公式サイト</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div>
+          <h3>ご注意事項</h3>
+          <p>
+            本サービスは不動産実務の視点から論点整理や選択肢の比較を行うものであり、
+            他社提案の否定や将来の取引結果・価格を保証するものではありません。
+          </p>
+          <p>
+            税務・法務・登記・測量等の個別専門判断は、提携士業等と連携のうえ対応します。
+          </p>
+        </div>
+      </div>
+      <div class="copyright">
+        &copy; <span id="year"></span> 合同会社TSC. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById("menuToggle");
+    const mainNav = document.getElementById("mainNav");
+    if (menuToggle && mainNav) {
+      menuToggle.addEventListener("click", () => {
+        mainNav.classList.toggle("open");
+      });
+      mainNav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => mainNav.classList.remove("open"));
+      });
+    }
+
+    // FAQ accordion
+    document.querySelectorAll(".faq-q").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const item = btn.closest(".faq-item");
+        const isOpen = item.classList.toggle("open");
+        btn.setAttribute("aria-expanded", String(isOpen));
+        const icon = btn.querySelector(".faq-icon");
+        if (icon) icon.textContent = isOpen ? "−" : "+";
+      });
+    });
+
+    // Form demo handler (replace with real endpoint for production)
+    const form = document.getElementById("consultForm");
+    const statusBox = document.getElementById("formStatus");
+    if (form && statusBox) {
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        statusBox.style.display = "block";
+        statusBox.textContent =
+          "入力内容を確認しました（現在はデモ表示です。本番公開時は送信先フォーム・メール通知を設定してください）。";
+      });
+    }
+
+    // Current year
+    const yearEl = document.getElementById("year");
+    if (yearEl) {
+      yearEl.textContent = String(new Date().getFullYear());
+    }
+  </script>
+</body>
+</html>
