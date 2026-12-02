@@ -398,7 +398,7 @@
       flex-shrink: 0;
     }
 
-    /* Contact Form */
+    /* Contact Box */
     .form-wrap {
       max-width: 740px;
       background: var(--surface);
@@ -408,44 +408,19 @@
       box-shadow: var(--shadow);
     }
 
-    .form-group {
-      margin-bottom: 18px;
-    }
-
-    label {
-      display: block;
-      font-size: 14px;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-
-    .req {
-      color: #b83227;
-      font-size: 12px;
-      margin-left: 4px;
-    }
-
-    input[type="text"],
-    input[type="email"],
-    input[type="tel"],
-    select,
-    textarea {
-      width: 100%;
-      padding: 12px 14px;
-      border: 1px solid #c7d2cb;
+    .form-guide {
+      margin: 0 0 20px;
+      padding: 16px;
       border-radius: 10px;
-      font-size: 15px;
-      font-family: inherit;
-      background: #fff;
+      background: var(--surface-alt);
+      font-size: 14px;
       color: var(--text);
     }
 
-    input:focus,
-    select:focus,
-    textarea:focus {
-      outline: none;
-      border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(31, 78, 61, 0.12);
+    .form-guide ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: var(--text-muted);
     }
 
     .checkbox-row {
@@ -454,21 +429,28 @@
       gap: 10px;
       font-size: 13.5px;
       color: var(--text-muted);
-      margin-bottom: 20px;
+      margin-bottom: 22px;
     }
 
     .checkbox-row input {
       margin-top: 4px;
     }
 
-    .form-status {
-      margin-top: 14px;
-      padding: 14px;
-      border-radius: 10px;
-      background: var(--surface-alt);
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .form-sublink {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .form-sublink a {
+      text-decoration: underline;
       color: var(--primary);
-      font-size: 14px;
-      display: none;
     }
 
     /* Footer & Company Info */
@@ -836,61 +818,40 @@
           <div class="section-kicker">CONTACT</div>
           <h2 class="section-title">セカンドオピニオンのご相談・お問い合わせ</h2>
           <p class="section-desc">
-            他社の提案書・査定書に関する迷いや、今後の進め方についてお気軽にご相談ください。
+            他社の提案書・査定書に関する迷いや、今後の進め方について専用フォームからお知らせください。
           </p>
         </div>
 
         <div class="form-wrap">
-          <form id="consultForm">
-            <div class="form-group">
-              <label for="name">お名前<span class="req">必須</span></label>
-              <input id="name" name="name" type="text" required placeholder="例：山田 太郎" />
-            </div>
+          <div class="form-guide">
+            <strong>フォーム入力時にお知らせいただくとスムーズな項目</strong>
+            <ul>
+              <li>他社から受けたリースバック提案の有無・気になっている点（買取価格、家賃、買い戻し条件など）</li>
+              <li>共有・借地・空き家・相続などの有無、ご希望の連絡方法</li>
+            </ul>
+          </div>
 
-            <div class="form-group">
-              <label for="email">メールアドレス<span class="req">必須</span></label>
-              <input id="email" name="email" type="email" required placeholder="example@domain.jp" />
-            </div>
+          <div class="checkbox-row">
+            <input id="agree" name="agree" type="checkbox" checked />
+            <label for="agree" style="font-weight: 400; margin: 0;">
+              特定の価格や成果を保証するものではなく、実務上の論点整理・選択肢比較を目的とした相談であることを確認しました。
+            </label>
+          </div>
 
-            <div class="form-group">
-              <label for="tel">電話番号（任意）</label>
-              <input id="tel" name="tel" type="tel" placeholder="03-4500-2490" />
-            </div>
-
-            <div class="form-group">
-              <label for="status">現在の状況<span class="req">必須</span></label>
-              <select id="status" name="status" required>
-                <option value="">選択してください</option>
-                <option value="has-proposal">他社からリースバックの提案書・査定書を受け取っている</option>
-                <option value="considering">リースバックを検討中だが、他社提案はまだない</option>
-                <option value="inheritance-shared">相続・共有・借地・空き家などが絡んでいる</option>
-                <option value="other">その他の不動産・契約条件について整理したい</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="message">ご相談内容・気になっている点<span class="req">必須</span></label>
-              <textarea
-                id="message"
-                name="message"
-                rows="5"
-                required
-                placeholder="例：買取価格や家賃設定の妥当性を確認したい、買い戻し条件や家族への説明で迷っている、など"
-              ></textarea>
-            </div>
-
-            <div class="checkbox-row">
-              <input id="agree" name="agree" type="checkbox" required />
-              <label for="agree" style="font-weight: 400; margin: 0;">
-                特定の価格や成果を保証するものではなく、実務上の論点整理・選択肢比較を目的とした相談であること、
-                および入力内容の取り扱いに同意します。
-              </label>
-            </div>
-
-            <button type="submit" class="btn btn-primary">相談内容を送信する</button>
-
-            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
-          </form>
+          <div class="form-actions">
+            <a
+              href="https://x.gd/1l24E"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+              id="openFormBtn"
+            >
+              相談フォームへ進む
+            </a>
+            <span class="form-sublink">
+              フォームURL：<a href="https://x.gd/1l24E" target="_blank" rel="noopener noreferrer">https://x.gd/1l24E</a>
+            </span>
+          </div>
         </div>
       </div>
     </section>
@@ -979,18 +940,6 @@
         if (icon) icon.textContent = isOpen ? "−" : "+";
       });
     });
-
-    // Form demo handler (replace with real endpoint for production)
-    const form = document.getElementById("consultForm");
-    const statusBox = document.getElementById("formStatus");
-    if (form && statusBox) {
-      form.addEventListener("submit", (e) => {
-        e.preventDefault();
-        statusBox.style.display = "block";
-        statusBox.textContent =
-          "入力内容を確認しました（現在はデモ表示です。本番公開時は送信先フォーム・メール通知を設定してください）。";
-      });
-    }
 
     // Current year
     const yearEl = document.getElementById("year");
